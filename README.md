@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# campusmart
+CampusMart is a student-focused online marketplace that allows university students to buy and sell second-hand products, including books, electronics, stationery, accessories, and hostel essentials. Built with Next.js, TypeScript, Tailwind CSS, and Supabase, with deployment on Vercel.
+>>>>>>> 356e97ed26cd668badb9977d56fdb84658e3e075
